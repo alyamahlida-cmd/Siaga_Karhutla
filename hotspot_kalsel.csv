@@ -1,0 +1,21 @@
+id,lokasi,lat,lon,waktu,kepercayaan,status,indeksSimpul,barisGrid,kolomGrid
+HS-001,Lahan Gambut Cempaka,-3.4812,114.8410,2026-10-12 08:15,88,Dilaporkan,4,0,2
+HS-002,Zona Semak Landasan Ulin,-3.4420,114.7615,2026-10-12 08:30,92,Dilaporkan,5,1,6
+HS-003,Hutan Rakyat Sungai Tiung,-3.4950,114.8620,2026-10-12 09:05,79,Dilaporkan,7,4,0
+HS-004,Lahan Gambut Cempaka Timur,-3.4835,114.8490,2026-10-12 09:20,85,Dilaporkan,4,5,5
+HS-005,Semak Belukar Liang Anggang,-3.4580,114.7320,2026-10-12 09:45,95,Dilaporkan,5,1,2
+HS-006,Pinggir Kanal Gambut Barat,-3.4610,114.7285,2026-10-12 10:10,74,Dilaporkan,4,2,5
+HS-007,Kebun Warga Sungai Tiung,-3.4985,114.8710,2026-10-12 10:25,81,Dilaporkan,7,5,1
+HS-008,Padang Ilalang Landasan Ulin,-3.4390,114.7580,2026-10-12 10:50,90,Dilaporkan,5,6,5
+HS-009,Gambut Dalam Cempaka,-3.4890,114.8530,2026-10-12 11:05,87,Dilaporkan,4,0,3
+HS-010,Hutan Sekunder Tiung,-3.5010,114.8680,2026-10-12 11:30,76,Dilaporkan,7,2,6
+HS-011,Lahan Terbuka Guntung Payung,-3.4480,114.7820,2026-10-12 11:45,83,Dilaporkan,5,4,1
+HS-012,Perkebunan Karet Cempaka,-3.4795,114.8350,2026-10-12 12:10,69,Dilaporkan,4,5,2
+HS-013,Semak Rawa Sungai Tiung,-3.4920,114.8595,2026-10-12 12:35,91,Dilaporkan,7,6,4
+HS-014,Lahan Gambut Selatan,-3.4860,114.8440,2026-10-12 13:00,84,Dilaporkan,4,1,1
+HS-015,Zona Penyangga Landasan Ulin,-3.4455,114.7690,2026-10-12 13:15,89,Dilaporkan,5,2,7
+HS-016,Hutan Campuran Tiung,-3.4970,114.8655,2026-10-12 13:40,77,Dilaporkan,7,5,6
+HS-017,Gambut Kering Cempaka,-3.4825,114.8475,2026-10-12 14:05,94,Dilaporkan,4,6,6
+HS-018,Semak Belukar Timur,-3.4510,114.7750,2026-10-12 14:20,72,Dilaporkan,5,7,5
+HS-019,Lahan Kosong Sungai Tiung,-3.4940,114.8610,2026-10-12 14:45,86,Dilaporkan,7,1,3
+HS-020,Gambut Utara Cempaka,-3.4780,114.8390,2026-10-12 15:10,80,Dilaporkan,4,3,6
